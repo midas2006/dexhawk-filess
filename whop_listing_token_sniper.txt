@@ -1,0 +1,94 @@
+WHOP LISTING — TOKEN SNIPER ALERT BOT
+======================================
+
+TITLE:
+Token Sniper Alert Bot — Real-Time New Listings on 6 Chains + Telegram Alerts
+
+PRICE:
+$47
+
+SHORT DESCRIPTION (shown in preview):
+Get instant Telegram alerts the moment new tokens launch on ETH, BSC, Solana, Base, Arbitrum, and Polygon. Fully configurable filters. Setup in 4 steps.
+
+FULL DESCRIPTION:
+─────────────────────────────────────────
+
+🔫 OVIX TOKEN SNIPER ALERT BOT
+
+Stop missing early launches. Get in before everyone else.
+
+This bot monitors 6 chains in real time and sends you an instant Telegram alert the moment a new token launches and passes your filters. While others are still scrolling Twitter looking for calls — you already know.
+
+─────────────────────────────────────────
+WHAT YOU GET IN EVERY ALERT:
+─────────────────────────────────────────
+
+✅ Token name, symbol, and contract address
+✅ Chain and DEX (Uniswap, PancakeSwap, Raydium etc.)
+✅ Time since listing — catch it in the first minutes
+✅ Current price
+✅ Liquidity in USD
+✅ 5-minute and 1-hour volume
+✅ Price change momentum (5m and 1h)
+✅ Buy vs sell transaction breakdown
+✅ Direct DEXScreener link — one tap to the chart
+
+─────────────────────────────────────────
+CHAINS MONITORED:
+─────────────────────────────────────────
+
+⟠ Ethereum
+🟡 BNB Smart Chain
+◎ Solana
+🔵 Base
+🔷 Arbitrum
+🟣 Polygon
+
+─────────────────────────────────────────
+FULLY CONFIGURABLE — YOUR STRATEGY, YOUR FILTERS:
+─────────────────────────────────────────
+
+Set your own thresholds for:
+• Minimum liquidity (filter out rugs automatically)
+• Maximum token age (only alerts in first X minutes of launch)
+• Minimum volume
+• Minimum price momentum
+• Minimum transaction count
+• Require social links / website
+
+Be aggressive and catch everything early. Or be conservative and only see high quality alerts. You control it completely.
+
+─────────────────────────────────────────
+SETUP IN 4 STEPS — NO CODING NEEDED:
+─────────────────────────────────────────
+
+1. Install the requirements (one command)
+2. Create a free Telegram bot via @BotFather (2 minutes)
+3. Paste your bot token and chat ID into the config
+4. Run the script
+
+Detailed README included. Most people are up and running in under 10 minutes.
+
+─────────────────────────────────────────
+WHAT'S INCLUDED:
+─────────────────────────────────────────
+
+📄 token_sniper.py — Full bot script
+📄 README.md — Complete setup guide with filter presets
+
+─────────────────────────────────────────
+WHO THIS IS FOR:
+─────────────────────────────────────────
+
+• Crypto traders who want to catch new launches early
+• Degen traders looking for momentum plays
+• Anyone tired of hearing about a token after it's already 10x'd
+• Traders who want to be first — not last
+
+─────────────────────────────────────────
+
+⚠️ This tool is for informational purposes only and does not constitute financial advice. Always do your own research. Crypto trading carries significant risk.
+
+─────────────────────────────────────────
+
+TAGS: crypto, token sniper, new listings, dex, ethereum, solana, bsc, base, telegram bot, trading tools, defi, early entry, automation
